@@ -5,7 +5,7 @@ const
   Model* = "hexgrad/Kokoro-82M"
   Voice* = "af_bella"
   Speed* = 1.0
-  ResponseFormat* = "opus"
+  ResponseFormat* = "wav"
   TotalTimeoutMs* = 120_000
   MaxRetries* = 5
 

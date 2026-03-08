@@ -3,7 +3,7 @@
   "model": "hexgrad/Kokoro-82M",
   "voice": "af_bella",
   "speed": 1.0,
-  "response_format": "opus",
+  "response_format": "wav",
   "max_retries": 5,
   "total_timeout_ms": 120000
 }
